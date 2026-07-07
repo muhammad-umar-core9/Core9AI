@@ -1,0 +1,6 @@
+.env
+
+node_modules
+
+/alert_archive.db
+
